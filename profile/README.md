@@ -1,5 +1,5 @@
 CURV Institute develops and tests Representational Science, a scientific framework that studies how complex systems encode, transform, and regulate information, and how failures at the representational level give rise to instability, inefficiency, and loss of control.
 
-Representational Science introduces new, testable structure while remaining consistent with established physics in verified regimes. CURV Institute operationalizes this into reproducible diagnostics and control methods, and publishes results openly.
+Representational Science introduces new, testable structure designed to remain consistent with established physics; consistency demonstrations to date are reduced-sector, model-system results (e.g., Schrödinger and weak-field recoveries in surrogate models), and the bridge from these reduced parameters to the framework's top-level multiplier is an open derivation problem. CURV Institute operationalizes this into reproducible diagnostics and control methods, and publishes results openly.
 
 When methods mature, independent applied companies license CURV intellectual property. Royalties flow back to the Institute, sustaining long-horizon basic research. All work is subject to internal and external technical review. CURV Institute stewards a new scientific layer and builds the institutional machinery required to validate and apply it over decades.
