@@ -1,4 +1,4 @@
-CURV Institute develops and validates Representational Science, a scientific framework that studies how complex systems encode, transform, and regulate information, and how failures at the representational level give rise to instability, inefficiency, and loss of control.
+CURV Institute develops and tests Representational Science, a scientific framework that studies how complex systems encode, transform, and regulate information, and how failures at the representational level give rise to instability, inefficiency, and loss of control.
 
 Representational Science introduces new, testable structure while remaining consistent with established physics in verified regimes. CURV Institute operationalizes this into reproducible diagnostics and control methods, and publishes results openly.
 
